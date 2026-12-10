@@ -29,5 +29,4 @@ I am a **BS Computer Science** student at **New Era University** with a flair fo
 
 ## 📫 Reach Me
 
-* **LinkedIn:** [Add your LinkedIn profile URL here](https://www.linkedin.com/in/your-profile)
 * **Email:** [almozaraaldrin@gmail.com](mailto:almozaraaldrin@gmail.com)
