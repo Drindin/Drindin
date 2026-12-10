@@ -12,10 +12,10 @@ I am a **BS Computer Science** student at **New Era University** with a flair fo
 
 ## 📜 Certifications & Courses
 
-* [**SQL and Relational Databases 101 (`DB0101EN`)**]([https://courses.cognitiveclass.ai/certificates/85c8efc03d95427b9ee89308b63a26b1](https://courses.cognitiveclass.ai/certificates/85c8efc03d95427b9ee89308b63a26b1)) — *Cognitive Class / IBM Skills Network* (Issued November 2, 2026)
-* [**Oracle Cloud Infrastructure Foundations Associate**]([https://your-oracle-badge-link-here](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=E721E469A011FA1CCE61ACBDDABFEAE43064279CD0C097BEF373FC8A53634025)) — *Oracle*
-* [**Oracle AI Database Foundations Associate**]([https://your-oracle-badge-link-here](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=AC2C562B3577066720C776B938BFF8AA7CC54EB0AA97552753F60D289B0994F0)) — *Oracle*
-* [**Oracle Cloud Infrastructure AI Foundations Associate**]([https://your-oracle-badge-link-here](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=17C502F957E911AF6DCE1B989D8ED0701B53439494ECC7CF9EA7820646EB9C85)) — *Oracle*
+* [**SQL and Relational Databases 101 (`DB0101EN`)**](https://courses.cognitiveclass.ai/certificates/85c8efc03d95427b9ee89308b63a26b1) — *Cognitive Class / IBM Skills Network* (Issued November 2, 2026)
+* [**Oracle Cloud Infrastructure Foundations Associate**](https://catalog-education.oracle.com/ords/certview/sharebadge?id=E721E469A011FA1CCE61ACBDDABFEAE43064279CD0C097BEF373FC8A53634025) — *Oracle*
+* [**Oracle AI Database Foundations Associate**](https://catalog-education.oracle.com/ords/certview/sharebadge?id=AC2C562B3577066720C776B938BFF8AA7CC54EB0AA97552753F60D289B0994F0) — *Oracle*
+* [**Oracle Cloud Infrastructure AI Foundations Associate**](https://catalog-education.oracle.com/ords/certview/sharebadge?id=17C502F957E911AF6DCE1B989D8ED0701B53439494ECC7CF9EA7820646EB9C85) — *Oracle*id=17C502F957E911AF6DCE1B989D8ED0701B53439494ECC7CF9EA7820646EB9C85)) — *Oracle*
 
 ---
 
