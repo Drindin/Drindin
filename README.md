@@ -29,5 +29,5 @@ I am a **BS Computer Science** student at **New Era University** with a flair fo
 
 ## 📫 Reach Me
 
-* **LinkedIn:** [Aldrin Almozara]((https://www.linkedin.com/in/aldrin-almozara-374778455/))
+* **LinkedIn:** [Aldrin Almozara](https://www.linkedin.com/in/aldrin-almozara-374778455/)
 * **Email:** [almozaraaldrin@gmail.com](mailto:almozaraaldrin@gmail.com)
