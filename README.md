@@ -6,7 +6,7 @@ I am a **BS Computer Science** student at **New Era University** with a flair fo
 
 ## 🎓 Education
 
-* **BS Computer Science** — *New Era University* (`2024–Present`)
+* **BS Computer Science** — *New Era University* (`2025–Present`)
 
 ---
 
